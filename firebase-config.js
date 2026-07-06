@@ -4,12 +4,12 @@
 // no son secretos: no incluyas aquí una clave privada de cuenta de servicio.
 
 const firebaseConfig = {
-  apiKey: "TU_API_KEY",
-  authDomain: "TU_PROYECTO.firebaseapp.com",
-  projectId: "TU_PROYECTO",
-  storageBucket: "TU_PROYECTO.appspot.com",
-  messagingSenderId: "TU_SENDER_ID",
-  appId: "TU_APP_ID",
+  apiKey: "AIzaSyD2ZOGQNrQzVOQmukqhgb4tVdd9j--lCFQ",
+  authDomain: "bitacora-tareas-348e6.firebaseapp.com",
+  projectId: "bitacora-tareas-348e6",
+  storageBucket: "bitacora-tareas-348e6.firebasestorage.app",
+  messagingSenderId: "428933487818",
+  appId: "1:428933487818:web:e230267a95bdce3c12a833"
 };
 
 // Firebase console → Cloud Messaging → "Certificados push web" → clave con par de claves.
