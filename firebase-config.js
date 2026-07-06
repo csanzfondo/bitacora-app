@@ -13,4 +13,4 @@ const firebaseConfig = {
 };
 
 // Firebase console → Cloud Messaging → "Certificados push web" → clave con par de claves.
-const VAPID_KEY = "TU_VAPID_KEY";
+const VAPID_KEY = BKxWA_iWjduPROPiBM0_URQZ5hRY1hzw89z5F91j8Kdw6w59iVgjiLnaE6AogfLArPD5G6qiCC00dWi_mpivCiY;
